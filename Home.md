@@ -4,4 +4,5 @@ Just putting my study notes here because I like using/practicing markdown.
 
 ToC:
 
-[cpp notes](cpp-notes)
+[isocpp Chapter 2](tour-2)
+[isocpp Chapter 3](tour-3)
