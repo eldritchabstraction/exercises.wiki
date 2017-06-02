@@ -36,3 +36,15 @@ lvalues can also be explicitly derived from rvalues using the `*` operator.
 rvalues can also be explicitly obtained from lvalues using the `&` operator.
 
 ***
+
+The following is paraphrased from this [blog](http://www.bogotobogo.com/cplusplus/cplusplus11.php)
+
+rvalue references contradict the rules described above. For example,
+```cpp
+void print(std::string const& s)
+{
+    std::cout << s << std::endl;
+}
+print("implicit conversion");  // creates temporary std::string object
+
+```
